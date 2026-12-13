@@ -1,3 +1,145 @@
 Hello I am Ajimullah
 git push origin master
 git commit -m "Resove merge conflicts"
+  Id CommandLine                                                                                                                                                                       
+  -- -----------                                                                                                                                                                       
+   1 try { . "c:\Users\MD AJIMULLAH\AppData\Local\Programs\Microsoft VS Code\c1c08d4bc3\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+   2 & 'C:\Users\MD AJIMULLAH\.local\bin\python3.15.exe' 'c:\Users\MD AJIMULLAH\Desktop\Ajimullah\testing.py'                                                                          
+   3 git status                                                                                                                                                                        
+   4 git init                                                                                                                                                                          
+   5 git add testing.py                                                                                                                                                                
+   6 git commit -m "Added testing python"                                                                                                                                              
+   7 git status                                                                                                                                                                        
+   8 git remote add origin https://github.com/Md-Ajimullah/Ajimullah.git                                                                                                               
+   9 git push origin master                                                                                                                                                            
+  10  git remote add origin https://github.com/Md-Ajimullah/Ajimullah.git                                                                                                              
+  11 git remote -v                                                                                                                                                                     
+  12 git push origin master                                                                                                                                                            
+  13 clear                                                                                                                                                                             
+  14 git log --oneline                                                                                                                                                                 
+  15 git status                                                                                                                                                                        
+  16 clear                                                                                                                                                                             
+  17 git push origin master                                                                                                                                                            
+  18 clear                                                                                                                                                                             
+  19 git push origin master                                                                                                                                                            
+  20 clear                                                                                                                                                                             
+  21 git push origin master                                                                                                                                                            
+  22 clear                                                                                                                                                                             
+  23 git status                                                                                                                                                                        
+  24 clear                                                                                                                                                                             
+  25 git status                                                                                                                                                                        
+  26 git add git_command.txt                                                                                                                                                           
+  27 git commit -m "Updated git commands"                                                                                                                                              
+  28 git pull origin master --allow-unrelated-histories                                                                                                                                
+  29 git push origin master                                                                                                                                                            
+  30 clear                                                                                                                                                                             
+  31 git pull origin master --allow-unrelated-histories                                                                                                                                
+  32 git status                                                                                                                                                                        
+  33 git push origin master                                                                                                                                                            
+  34 git status                                                                                                                                                                        
+  35 clear                                                                                                                                                                             
+  36 code git_command.txt                                                                                                                                                              
+  37 code git_command.txt                                                                                                                                                              
+  38 code git_command.txt                                                                                                                                                              
+  39 code git_commit.txt                                                                                                                                                               
+  40 git add git_command.txt                                                                                                                                                           
+  41 git add testing.py                                                                                                                                                                
+  42 git commit -m "Resolved merge conflicts"                                                                                                                                          
+  43 git push origin master                                                                                                                                                            
+  44 git add git_commit.txt                                                                                                                                                            
+  45 git push origin master                                                                                                                                                            
+  46 git add git_commit.txt                                                                                                                                                            
+  47  git push origin master                                                                                                                                                           
+  48 git commit -m "Resolved merge conflicts"                                                                                                                                          
+  49 git push origin master                                                                                                                                                            
+  50 clear                                                                                                                                                                             
+  51 git push origin master                                                                                                                                                            
+  52 clear                                                                                                                                                                             
+  53 git status                                                                                                                                                                        
+  54 git add .                                                                                                                                                                         
+  55 git commit -m "Updated git commit and testing files"                                                                                                                              
+  56 git pull --rebase origin master                                                                                                                                                   
+  57 git push origin master                                                                                                                                                            
+  58 git pull --rebase origin master                                                                                                                                                   
+  59 clear                                                                                                                                                                             
+  60 git branch                                                                                                                                                                        
+  61 git branch dev                                                                                                                                                                    
+  62 branch                                                                                                                                                                            
+  63 git ranch                                                                                                                                                                         
+  64 git branch                                                                                                                                                                        
+  65 git switch dev                                                                                                                                                                    
+  66 git status                                                                                                                                                                        
+  67 git add this_is+from_dev.txt                                                                                                                                                      
+  68 git commit -m "Added dev files"                                                                                                                                                   
+  69 git status                                                                                                                                                                        
+  70 git log                                                                                                                                                                           
+  71 clear                                                                                                                                                                             
+  72 git log --oneline                                                                                                                                                                 
+  73 git status                                                                                                                                                                        
+  74 git switch dev                                                                                                                                                                    
+  75 git switch master                                                                                                                                                                 
+  76 git status                                                                                                                                                                        
+  77 clear                                                                                                                                                                             
+  78 git checkout dev                                                                                                                                                                  
+  79 git log --oneline                                                                                                                                                                 
+  80 git status                                                                                                                                                                        
+  81 git push origin dev                                                                                                                                                               
+  82 git checkout master                                                                                                                                                               
+  83 git status                                                                                                                                                                        
+  84 git log                                                                                                                                                                           
+  85 clear                                                                                                                                                                             
+  86 git status                                                                                                                                                                        
+  87 clear                                                                                                                                                                             
+  88 git checkout dev                                                                                                                                                                  
+  89 git log --onelne                                                                                                                                                                  
+  90 git log -oneline                                                                                                                                                                  
+  91 git log --line                                                                                                                                                                    
+  92 git log --oneline                                                                                                                                                                 
+  93 git checkout dev                                                                                                                                                                  
+  94 clear                                                                                                                                                                             
+  95 git push origin dev                                                                                                                                                               
+  96 git status                                                                                                                                                                        
+  97 git checkout master                                                                                                                                                               
+  98 git branch                                                                                                                                                                        
+  99 git checkout dev                                                                                                                                                                  
+ 100 clear                                                                                                                                                                             
+ 101 git status                                                                                                                                                                        
+ 102 git add this_is_dev_file.txt                                                                                                                                                      
+ 103 git commit -m "Added dev file"                                                                                                                                                    
+ 104 git checkout master                                                                                                                                                               
+ 105 ls                                                                                                                                                                                
+ 106 git checkout dev                                                                                                                                                                  
+ 107 git push origin dev                                                                                                                                                               
+ 108 git checkout master                                                                                                                                                               
+ 109 git pull origin master                                                                                                                                                            
+ 110 git checkout dev                                                                                                                                                                  
+ 111 git add hello.txt                                                                                                                                                                 
+ 112 git commit -m "Added hello file"                                                                                                                                                  
+ 113 git pull origin dev                                                                                                                                                               
+ 114 clear                                                                                                                                                                             
+ 115 git status                                                                                                                                                                        
+ 116 git checkout master                                                                                                                                                               
+ 117 git status                                                                                                                                                                        
+ 118 clear                                                                                                                                                                             
+ 119 git status                                                                                                                                                                        
+ 120 clear                                                                                                                                                                             
+ 121 git branch meta                                                                                                                                                                   
+ 122 git checkout meta                                                                                                                                                                 
+ 123 git status                                                                                                                                                                        
+ 124 git add hello.txt                                                                                                                                                                 
+ 125 git commit -m "Added new file"                                                                                                                                                    
+ 126 git checkout master                                                                                                                                                               
+ 127 git checkout meta                                                                                                                                                                 
+ 128 git push origin meta                                                                                                                                                              
+ 129 git status                                                                                                                                                                        
+ 130 git checkout master                                                                                                                                                               
+ 131 git status                                                                                                                                                                        
+ 132 git pull origin master                                                                                                                                                            
+ 133 clear                                                                                                                                                                             
+ 134 git branch                                                                                                                                                                        
+ 135 git pull origin dev                                                                                                                                                               
+ 136 git fetch                                                                                                                                                                         
+ 137 git status                                                                                                                                                                        
+ 138 clear                                                                                                                                                                             
+ 139 dir a:h                                                                                                                                                                           
+ 140 dir a,h          
