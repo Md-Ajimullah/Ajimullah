@@ -1,0 +1,41 @@
+                          
+    python testing.py                                                                                                                                                                 
+    testing.py                                                                                                                                                                        
+    clear                                                                                                                                                                             
+    python testing.py                                                                                                                                                                 
+    git status                                                                                                                                                                        
+    git add "testing.py"                                                                                                                                                              
+    git status                                                                                                                                                                        
+   git rm --cached "testing.py" -y                                                                                                                                                   
+   git status                                                                                                                                                                        
+   git rm --cached testing.py                                                                                                                                                        
+   git sttaus                                                                                                                                                                        
+   git styatus                                                                                                                                                                       
+   clear                                                                                                                                                                             
+   git status                                                                                                                                                                        
+   git add testing.py                                                                                                                                                                
+   git status                                                                                                                                                                        
+   git rm --cached testing.py                                                                                                                                                        
+   git status                                                                                                                                                                        
+   clear                                                                                                                                                                             
+   git commit -m "added testing files"                                                                                                                                               
+   git config --global user.name "Md Ajimullah"                                                                                                                                      
+   git config --global user.email "mdajimullah707070@gmail.com"                                                                                                                      
+   git config --global --list                                                                                                                                                        
+   git commit -m "Added testing files"                                                                                                                                               
+   clear                                                                                                                                                                             
+   git commit -m "Added testing files"                                                                                                                                               
+   git add .                                                                                                                                                                         
+   git commit -m "Added testing files"                                                                                                                                               
+   git log --oneline                                                                                                                                                                 
+   clear                                                                                                                                                                             
+   git status                                                                                                                                                                        
+   rm testing.py                                                                                                                                                                     
+   git store testing.py                                                                                                                                                              
+   git restore testing.py                                                                                                                                                            
+   clear                                                                                                                                                                             
+   git log oneline                                                                                                                                                                   
+   git log online                                                                                                                                                                    
+   git log --oneline  
+  git copy from name repository
+  git push origin master
